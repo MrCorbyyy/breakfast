@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Solid Brand Crimson Background -->
+  <rect width="1024" height="1024" rx="224" fill="#E22026" />
+
+  <!-- Warm Steam / Aroma Arc -->
+  <path
+    d="M 442 268 Q 512 204 582 268"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="48"
+    stroke-linecap="round"
+  />
+
+  <!-- Bold Geometric C Cup/Bowl Mark -->
+  <path
+    d="M 673.4 418.6 A 200 200 0 1 0 673.4 701.4"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="104"
+    stroke-linecap="round"
+  />
+
+  <!-- Hub Dot (Morning Sun / Focal Point) -->
+  <circle cx="588" cy="560" r="46" fill="#FFFFFF" />
+</svg>
